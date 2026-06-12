@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+Allow: /movies
+Allow: /movies/
+
+# Block video player pages + thin search routes (keep content/info pages crawlable)
+Disallow: /watch/
+Disallow: /search/
+Disallow: /movies/watch/
+Disallow: /movies/search
+
+# Let major crawlers in fast (helps speed up indexing)
+User-agent: Googlebot
+Allow: /
+Disallow: /watch/
+Disallow: /movies/watch/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /watch/
+Disallow: /movies/watch/
+
+Sitemap: https://offanime.cc/sitemap.xml
